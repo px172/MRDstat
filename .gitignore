@@ -1,0 +1,21 @@
+.Rproj.user
+
+# R 相關暫存檔
+.Rhistory
+.RData
+.Ruserdata
+
+# renv 相關 (只排除套件庫，保留設定)
+renv/library/
+renv/python/
+renv/staging/
+
+# 資料目錄 (建議只上傳小型的範例資料，大型資料排除)
+data/*
+# 如果你想保留 data 資料夾但排除內容，可以用上面的設定
+# 如果有特定的說明文件要保留，可以加這行：
+!data/README.md
+
+# OS 產生的垃圾檔
+Thumbs.db
+.DS_Store
